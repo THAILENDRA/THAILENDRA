@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there, I'm Thailendra Yadav 👋
 
-<!--
-**THAILENDRA/THAILENDRA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.Tech Computer Science Graduate** | 💻 **PGCP-AC Trainee @ C-DAC**
 
-Here are some ideas to get you started:
+I am a full-stack software developer building clean, scalable web applications and solving problems with Data Structures & Algorithms. Currently sharpening my end-to-end engineering skills through C-DAC's Post Graduate Certificate Programme in Advanced Computing (PGCP-AC).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Languages**
+![Java](https://shields.io)
+![C++](https://shields.io)
+![JavaScript](https://shields.io)
+![HTML5](https://shields.io)
+![SQL](https://shields.io)
+
+**Frameworks & Backend**
+![React](https://shields.io)
+![Node.js](https://shields.io)
+![.NET](https://shields.io)
+
+**Databases**
+![MySQL](https://shields.io)
+![MongoDB](https://shields.io)
+
+---
+
+### 🌱 What I'm Currently Working On
+- 🔭 Building full-stack projects during **PGCP-AC @ C-DAC**
+- 🧠 Practicing **Data Structures, Algorithms, and OOP** in Java & C++
+- 💼 Open to **Software Developer / Full-Stack Engineer** opportunities
+
+---
+
+### 📫 Connect With Me
+- 🔗 **LinkedIn:** [www.linkedin.com/in/thailendra-yadav-b3265b2a9)
+- 📧 **Email:** thailendraofficial@gmail.com
